@@ -1,0 +1,5 @@
+.home, .about, .gallery{
+    height: 100vh;
+    background-color: green;
+    margin-bottom: 50px;
+}
